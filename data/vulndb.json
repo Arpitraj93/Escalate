@@ -1,0 +1,21 @@
+{
+  "sudo": [
+    {"version_below": "1.9.5p2", "flag": "CVE-2021-3156 (Baron Samedit)", "severity": "critical"},
+    {"version_below": "1.8.28", "flag": "CVE-2019-14287 (sudo -u#-1 bypass)", "severity": "high"},
+    {"version_below": "1.9.12p2", "flag": "CVE-2023-22809 (sudoedit bypass)", "severity": "high"}
+  ],
+  "kernel_linux": [
+    {"version_below": "5.8.0", "flag": "CVE-2021-3493 (OverlayFS LPE)", "severity": "critical"},
+    {"version_below": "5.16.11", "flag": "CVE-2022-0847 (Dirty Pipe)", "severity": "critical"},
+    {"version_below": "4.10.0", "flag": "CVE-2017-16995 (eBPF LPE)", "severity": "high"}
+  ],
+  "openssh": [
+    {"version_below": "7.7", "flag": "CVE-2018-15473 (user enum)", "severity": "low"}
+  ],
+  "polkit": [
+    {"version_below": "0.120", "flag": "CVE-2021-4034 (PwnKit)", "severity": "critical"}
+  ],
+  "docker": [
+    {"version_below": "18.09.2", "flag": "CVE-2019-5736 (runc container escape)", "severity": "critical"}
+  ]
+}
